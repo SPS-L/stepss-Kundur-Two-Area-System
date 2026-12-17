@@ -9,7 +9,7 @@ The system comprises two symmetric areas connected by a weak tie, each with two 
 | File | Description |
 |------|-------------|
 | `lf.dat` | Power-flow data (buses, lines, transformers, operating point) |
-| `dyn.dat` | Dynamic data: machines, `exc_kundur` AVR/PSS, thermal governors, PSS enabled |
+| `dyn.dat` | Dynamic data: machines with `ST1C` AVRs, `PSS1A` stabilizers and `IEEEG1` thermal governors, PSS enabled |
 | `dyn_noPSS.dat` | Same as `dyn.dat` with the PSS gain (KSTAB) set to zero |
 | `disturb.dst` | Disturbance scenario: +0.5 pu active-power step on load L9 at t = 1 s, 60 s horizon |
 | `obs.dat` | Observables selection |
