@@ -83,7 +83,7 @@ That part generates its own `eig.dst`, because `EIG` linearises about whatever s
 system is in when it fires and so must run under a scenario with no events in it. The file
 is not committed; the GUI writes the same one for itself when you press Run analysis.
 
-Verified against **stepss 3.81** (RAMSES 3.81) on Linux.
+Verified against **stepss 4.00** (RAMSES 4.00, HELIOS 1.7.1) on macOS.
 
 ## Documentation
 
